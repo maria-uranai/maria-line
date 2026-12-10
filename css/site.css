@@ -179,3 +179,12 @@ h1,h2,h3{word-break:auto-phrase}
 .signature{display:flex;align-items:center;justify-content:flex-end;gap:.7rem;margin-top:.6rem}
 .signature img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 14px rgba(24,32,76,.18)}
 .signature p{margin:0;font-family:var(--display);font-weight:800;letter-spacing:.3em;color:var(--navy)}
+
+/* マリアの吹き出し（解説記事風） */
+.say{display:grid;grid-template-columns:60px 1fr;gap:.9rem;align-items:start;margin:.4rem 0}
+.say .face{display:flex;flex-direction:column;align-items:center;gap:.2rem}
+.say .face img{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 4px 12px rgba(24,32,76,.18)}
+.say .face span{font-size:.72rem;font-weight:700;color:var(--gold);letter-spacing:.1em}
+.say .words{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.85rem 1rem;font-size:.97rem;line-height:1.85;color:var(--navy)}
+.say .words::before{content:"";position:absolute;top:18px;left:-8px;width:14px;height:14px;background:#fff;border:1px solid var(--line);border-width:0 0 1px 1px;transform:rotate(45deg)}
+.say .words p{margin:0}
