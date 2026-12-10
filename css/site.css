@@ -188,3 +188,14 @@ h1,h2,h3{word-break:auto-phrase}
 .say .words{position:relative;background:#fff;border:1px solid var(--line);border-radius:16px;padding:.85rem 1rem;font-size:.97rem;line-height:1.85;color:var(--navy)}
 .say .words::before{content:"";position:absolute;top:18px;left:-8px;width:14px;height:14px;background:#fff;border:1px solid var(--line);border-width:0 0 1px 1px;transform:rotate(45deg)}
 .say .words p{margin:0}
+
+/* スマホでのゆとり：囲みや画像の前後を広めに */
+main .inner{gap:4.4rem}
+section{gap:1.4rem}
+section > :is(.soft,.result,.duo,.points,.photo,.say,.talks,.why,.limited,ol.steps),
+.prose > :is(.say,.profile,.result){margin-block:.9rem}
+section > .disclaimer{margin-top:-.2rem;margin-bottom:.6rem}
+.talks{gap:2.2rem}
+.cta{gap:1.5rem}
+.cta .ex{margin-block:.4rem}
+.lead-in{margin-block:.6rem}
