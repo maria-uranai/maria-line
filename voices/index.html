@@ -24,7 +24,7 @@
     <p class="kicker">VOICES</p>
     <h1>お客様の声</h1>
     <p class="sub">想いを抱えて、<br>マリアのもとを訪ねてくださった方から</p>
-    <p class="sign">MARIA</p>
+    <div class="byline"><img class="avatar" src="../images/maria_icon.jpg" alt="マリア" width="88" height="88"><p class="sign">MARIA</p></div>
   </div>
 </header>
 
@@ -164,16 +164,28 @@
 <section class="cta" aria-labelledby="h4s">
   <h2 id="h4s"><span class="en">FREE READING</span>まずは、<br>無料鑑定から</h2>
   <p>まだ無料鑑定を<br>受けていない方は、</p>
-  <p>LINEに戻って、<br>メニューの<br><strong>「無料鑑定のお申し込み」</strong><br>から、お気軽にどうぞ。</p>
+  <p>このLINEに<br><strong>「無料鑑定希望」</strong>と<br>ひと言、送ってくださいね。</p>
+  <div class="copy"><button type="button" data-t="無料鑑定希望">「無料鑑定希望」をコピー</button></div>
+  <p class="toast" id="toast" aria-live="polite"></p>
   <p class="small">あなたのお話を、<br>心を込めて視させていただきます。</p>
 </section>
 
 <section class="prose">
-  <p class="sign-off">マリア</p>
+  <div class="signature"><img src="../images/maria_icon.jpg" alt="" width="52" height="52"><p>マリア</p></div>
 </section>
 
 </div></main>
 
 <footer>※魂・波動・祈祷などは、<br>マリア独自の考え方であり、<br>科学的に実証されたものではありません。</footer>
+<script>
+document.querySelectorAll('.copy button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.getAttribute('data-t'),toast=document.getElementById('toast');
+    function done(){toast.textContent='「'+t+'」をコピーしました。LINEに戻って貼りつけ、そのまま送ってください。';}
+    function fallback(){toast.textContent=t+'（長押しで選んでコピーしてください）';}
+    try{navigator.clipboard.writeText(t).then(done,fallback);}catch(e){fallback();}
+  });
+});
+</script>
 </body>
 </html>
