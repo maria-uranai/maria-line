@@ -11,8 +11,8 @@
   --rose-bg:#fbe9ec;
   --line:#e6dfd1;
   --mist:#e8ecf6;
-  --display:"Shippori Mincho","Yu Mincho","YuMincho","Hiragino Mincho ProN",serif;
-  --body:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic","Meiryo",sans-serif;
+  --display:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
+  --body:"Noto Sans JP","Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;
   color-scheme:light;
 }
 html{background:var(--paper)}
@@ -77,7 +77,7 @@ ol.steps span{font-size:.95rem;color:var(--sub)}
 .photo img{display:block;width:100%;height:auto}
 .photo .spark{position:absolute;color:var(--gold);font-size:1rem;line-height:1}
 .photo .s1{top:4px;left:8px}.photo .s2{top:4px;right:8px}.photo .s3{bottom:4px;left:8px}.photo .s4{bottom:4px;right:8px}
-.photo figcaption{text-align:center;font-family:var(--display);font-weight:600;font-size:.95rem;color:var(--navy);padding-top:.5rem;letter-spacing:.1em}
+.photo figcaption{text-align:center;font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--navy);padding-top:.5rem;letter-spacing:.1em}
 .disclaimer{font-size:.85rem;color:var(--sub);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.8rem 1rem;line-height:1.8}
 
 /* プラン */
@@ -91,7 +91,7 @@ ol.steps span{font-size:.95rem;color:var(--sub)}
 .plan .type{font-size:.9rem;font-weight:700;color:var(--gold)}
 .plan h3{font-size:1.4rem;color:var(--navy)}
 .plan h3 .plus2{display:block;font-size:.85em}
-.plan .catch{font-family:var(--display);font-weight:600;color:var(--rose);font-size:1.02rem}
+.plan .catch{font-family:var(--display);font-weight:700;color:var(--rose);font-size:1.02rem}
 .incl{background:var(--paper);border-radius:12px;padding:.9rem 1rem;display:flex;flex-direction:column;gap:.35rem}
 .incl .lbl{font-size:.85rem;font-weight:700;color:var(--sub)}
 .incl ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.3rem}
@@ -160,11 +160,11 @@ h1,h2,h3{word-break:auto-phrase}
 @media (max-width:380px){body{font-size:16px}.price .now{font-size:2.1rem}}
 
 /* コラム用 */
-.hero .sub{font-family:var(--display);font-weight:600;font-size:1.02rem;color:#fff}
+.hero .sub{font-family:var(--display);font-weight:700;font-size:1.02rem;color:#fff}
 .prose{display:flex;flex-direction:column;gap:1rem}
 .soft{background:var(--mist);border-radius:14px;padding:1.2rem 1.3rem;display:flex;flex-direction:column;gap:.6rem}
 .soft .ttl{font-weight:700;color:var(--navy);text-align:center}
-.lead-in{font-family:var(--display);font-weight:600;font-size:1.08rem;color:var(--navy);text-align:center;line-height:1.9}
+.lead-in{font-family:var(--display);font-weight:700;font-size:1.08rem;color:var(--navy);text-align:center;line-height:1.9}
 .cta .ex{background:rgba(255,255,255,.08);border-radius:14px;padding:1rem 1.1rem;text-align:left;display:flex;flex-direction:column;gap:.5rem}
 .cta .ex .dots li::before{background:#ecd9a8}
 .cta strong{color:#ecd9a8}
@@ -199,3 +199,7 @@ section > .disclaimer{margin-top:-.2rem;margin-bottom:.6rem}
 .cta{gap:1.5rem}
 .cta .ex{margin-block:.4rem}
 .lead-in{margin-block:.6rem}
+
+/* ゴシック体（Noto Sans JP）に統一。本文はnote程度の太さ・濃さに */
+body{color:#2a2d3e;font-weight:400;-webkit-font-smoothing:auto}
+h1,h2,h3{font-weight:700;letter-spacing:.03em}
