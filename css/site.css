@@ -146,6 +146,9 @@ ol.steps span{font-size:.95rem;color:var(--sub)}
 .copy{display:flex;flex-direction:column;gap:.6rem}
 .copy button{font-family:var(--body);font-size:1rem;font-weight:700;color:var(--navy);background:#fff;border:0;border-radius:999px;padding:.75rem 1rem;cursor:pointer}
 .copy button:hover{background:#f6eedb}
+.copy a{display:block;text-align:center;text-decoration:none;font-family:var(--body);font-size:1rem;font-weight:700;color:var(--navy);background:#fff;border-radius:999px;padding:.75rem 1rem}
+.copy a:hover{background:#f6eedb}
+.copy a:focus-visible{outline:3px solid #ecd9a8;outline-offset:2px}
 .copy button:focus-visible{outline:3px solid #ecd9a8;outline-offset:2px}
 .toast{min-height:1.5em;font-size:.92rem;color:#ecd9a8}
 .cta .small{font-size:.88rem;color:#d9dcea}
